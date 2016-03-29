@@ -29,7 +29,6 @@ OR
 run the migrations and seed the database with test data
 `php artisan migrate:refresh --seed`
 
+Publish any vendor files from service providers that were brought in via composer ( right now just laracasts/flash )
 
-
-
-
+`php artisan vendor:publish`
