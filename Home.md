@@ -4,5 +4,7 @@
 ## Installation
 
 `git clone`
+
 `composer install`
+
 `php artisan key:generate`
