@@ -1,5 +1,9 @@
 # Welcome to the pws-schedule wiki!
 
+Screenshot
+
+![screenshot](http://imgur.com/vdT3tGr)
+
 ## Installation
 
 Clone the repository:
