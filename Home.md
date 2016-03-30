@@ -2,7 +2,7 @@
 
 Screenshot
 
-[screenshot](http://imgur.com/vdT3tGr)
+![screenshot](http://imgur.com/vdT3tGr)
 
 ## Installation
 
