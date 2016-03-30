@@ -21,13 +21,13 @@ Create a composer.json file and add the following text:
 
 `composer install`
 
-The following is a basic class that uses Guzzle to access the API via a javascript web token to make a post with JSON data.  Let me know if you find any issues.
+The following is a basic class that uses Guzzle to access the API via a javascript web token to make a post with JSON data.  Drop index.php in the root of my_test_app Let me know if you find any issues.
 
 [index.php](/SibLiant/pws-schedule/blob/master/api_example/index.php)
 
 
 
-Adjust the above code by adding your own user / pass for authentication.  I brought up a web server via the PHP built in server as follows:
+Adjust the above code by adding your own user / pass for authentication.  I brought up a web server via the PHP built-in server as follows:
 
 `php -S localhost:8001 -t /var/www/my_test_app` 
 
