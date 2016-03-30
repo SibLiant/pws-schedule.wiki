@@ -1,5 +1,3 @@
-# API
-
 As of now the calendar has a basic javascript web token controller that will allow any registered user to authenticate against a url that returns a web token.  this token can then be used  to post JSON directly into the database.  The idea was to allow a client coder to write some of their own PHP to get and format their schedule / calendar data and post that to an account for display.  Below is a working example.
 
 ### Some initial setup
