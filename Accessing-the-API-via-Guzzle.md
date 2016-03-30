@@ -10,14 +10,14 @@ Create a new directory that will serve a basic web app and cd into it
 
 Create a composer.json file and add the following text:
 
-`
+```
 {
     "require": {
         "guzzlehttp/guzzle": "^6.1",
         "raveren/kint": "^1.0"
     }
 }
-`
+```
 
 `composer install`
 
