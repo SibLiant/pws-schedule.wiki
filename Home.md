@@ -1,9 +1,5 @@
 # Welcome to the pws-schedule wiki!
 
-screenshot
-
-![screenshot](/blob/master/public/img/pws_scheduler_screenshot.png)
-
 ## Installation
 
 Clone the repository:
