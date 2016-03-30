@@ -23,7 +23,7 @@ Create a composer.json file and add the following text:
 
 The following is a basic class that uses Guzzle to access the API via a javascript web token to make a post with JSON data.  Let me know if you find any issues.
 
-[index.php](/blob/master/api_example/index.php)
+[index.php](/SibLiant/pws-schedule/blob/master/api_example/index.php)
 
 
 
